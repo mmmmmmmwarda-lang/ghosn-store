@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "GHOSN | غُصن",
+    "description": "An olfactory heritage woven from natural botanical essences"
+  },
+  "nav": {
+    "collections": "Collections",
+    "heritage": "Heritage",
+    "boutique": "The boutique",
+    "craft": "Craftsmanship",
+    "switch": "العربية"
+  },
+  "hero": {
+    "tagline": "Details that speak in silence",
+    "sub": "An olfactory heritage woven from natural botanical essences",
+    "cta": "Explore collections"
+  },
+  "collections": {
+    "title": "Collections",
+    "empty": "No products in this collection yet.",
+    "all": "All collections",
+    "men": {
+      "name": "Men",
+      "text": "Fragrances for men"
+    },
+    "women": {
+      "name": "Women",
+      "text": "Fragrances for women"
+    },
+    "bakhoor": {
+      "name": "Bakhoor",
+      "text": "Warmth that fills the room"
+    }
+  }
+}

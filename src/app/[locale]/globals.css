@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f5f1e8;
+  --color-forest: #233529;
+  --color-olive: #8d8474;
+  --font-arabic: "Amiri", serif;
+  --font-display: "Cormorant Garamond", "Amiri", serif;
+  --font-body: "Inter", "Amiri", sans-serif;
+}
+
+body { background: var(--color-ivory); color: var(--color-forest); font-family: var(--font-body); }
+:lang(ar) body { font-family: var(--font-arabic); }
+:focus-visible { outline: 2px solid var(--color-forest); outline-offset: 4px; }
+
+.branch { transform-origin: 55% 0; animation: sway 11s ease-in-out infinite alternate; }
+@keyframes sway { from { rotate: -0.6deg; } to { rotate: 0.6deg; } }
+@media (prefers-reduced-motion: reduce) { .branch { animation: none; } }
