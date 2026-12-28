@@ -16,3 +16,18 @@ body { background: var(--color-ivory); color: var(--color-forest); font-family: 
 .branch { transform-origin: 55% 0; animation: sway 11s ease-in-out infinite alternate; }
 @keyframes sway { from { rotate: -0.6deg; } to { rotate: 0.6deg; } }
 @media (prefers-reduced-motion: reduce) { .branch { animation: none; } }
+@keyframes ghosnMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.ghosn-marquee {
+  display: flex;
+  width: max-content;
+  animation: ghosnMarquee 18s linear infinite;
+  will-change: transform;
+}
