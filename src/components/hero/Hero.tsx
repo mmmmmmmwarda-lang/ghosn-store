@@ -6,10 +6,10 @@ import { OliveBranch } from "@/components/brand/OliveBranch";
 export function Hero() {
   const t = useTranslations("hero");
   return (
-        <main className="relative overflow-x-hidden">
+            <main className="relative overflow-x-hidden">
       <OliveBranch />
       {/* Physical layout stays left-anchored in both languages so the branch never covers text */}
-            <section dir="ltr" className="relative flex flex-col md:flex-row min-h-[80dvh] items-center gap-6 px-6 pb-16">
+                  <section dir="ltr" className="relative flex flex-col md:flex-row min-h-[80dvh] items-center gap-6 px-6 pb-16">
         <p aria-label="1970" className="flex flex-col self-center font-display text-3xl leading-[1.5] text-olive">
           {[..."1970"].map((d, i) => <span aria-hidden key={i}>{d}</span>)}
         </p>
