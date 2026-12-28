@@ -7,46 +7,53 @@ export function Hero() {
   const t = useTranslations("hero");
 
   return (
-    <main className="relative overflow-x-hidden">
-      <OliveBranch />
-      {/* Physical layout stays left-anchored in both languages so the branch never covers text */}
-      <section
-        dir="ltr"
-        className="relative flex min-h-[80dvh] items-center gap-4 px-4 pt-36 pb-16 sm:gap-6 sm:px-6 sm:pt-12"
-      >
-        <p
-          aria-label="1970"
-          className="flex w-6 shrink-0 flex-col items-center self-center font-display text-2xl leading-[1.45] sm:w-auto sm:text-3xl"
-        >
-          {[..."1970"].map((d, i) => (
-            <span aria-hidden="true" key={i}>
-              {d}
-            </span>
+    <main className="relative overflow-x-hidden bg-[#f5f0e6]">
+      {/* شريط 1970 المتحرك */}
+      <div className="overflow-hidden bg-[#3a4738] py-2 text-[#f5f0e6]">
+        <div className="flex w-max animate-[marquee_18s_linear_infinite] gap-6 whitespace-nowrap text-xs tracking-[0.25em] sm:text-sm">
+          {Array.from({ length: 16 }).map((_, i) => (
+            <span key={i}>• 1970</span>
           ))}
-        </p>
+        </div>
+      </div>
 
-        <div className="mx-auto w-full max-w-[260px] text-center sm:max-w-xl">
-          <h1 className="flex justify-center">
-            <Image
-              src="/brand/logo.png"
-              alt="غُصن GHOSN"
-              width={972}
-              height={504}
-              className="h-auto w-full"
-            />
-          </h1>
-          <div dir="auto" className="mt-7 sm:mt-8">
-            <p className="font-arabic text-2xl leading-[1.9] sm:text-4xl">
-              {t("tagline")}
-            </p>
-            <p className="mt-2 text-sm leading-loose sm:text-base">{t("sub")}</p>
-            <Link
-              href="/collections"
-              className="mt-7 inline-block border border-olive/60 px-6 py-2.5 sm:mt-8"
-            >
-              {t("cta")}
-            </Link>
+      <section className="mx-auto flex min-h-[80dvh] max-w-4xl flex-col justify-center px-4 py-10 sm:px-6">
+        {/* الغصن + الفقرة من 4 سطور */}
+        <div className="grid grid-cols-[1.15fr_1fr] items-center gap-3 sm:gap-8">
+          <div className="flex justify-end">
+            <OliveBranch className="w-40 sm:w-64 md:w-72" />
           </div>
+          <p
+            dir="rtl"
+            className="font-arabic text-sm leading-[1.9] text-[#2f3a2e] sm:text-lg"
+          >
+            {t("poem")}
+          </p>
+        </div>
+
+        {/* اللوجو + العنوان + الزر */}
+        <div className="mx-auto mt-8 flex w-full max-w-md flex-col items-center text-center">
+          <Image
+            src="/brand/logo.png"
+            alt="غُصن GHOSN"
+            width={972}
+            height={504}
+            className="h-auto w-56 sm:w-72"
+          />
+
+          <p className="mt-8 font-arabic text-3xl leading-[1.7] text-[#2f3a2e] sm:text-4xl">
+            {t("tagline")}
+          </p>
+          <p className="mt-2 text-sm leading-loose text-[#4a5248] sm:text-base">
+            {t("sub")}
+          </p>
+
+          <Link
+            href="/collections"
+            className="mt-8 inline-block rounded-sm bg-[#3a4738] px-8 py-3 font-arabic text-base text-[#f5f0e6] transition hover:opacity-90"
+          >
+            اشتري الان
+          </Link>
         </div>
       </section>
     </main>
