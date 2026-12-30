@@ -13,23 +13,29 @@
   "hero": {
     "tagline": "Details that speak in silence",
     "sub": "An olfactory heritage woven from natural botanical essences",
-    "cta": "Explore collections"
+    "announce": "The first iconic fragrance",
+    "product": "GHOSN Perfume — 100 ml",
+    "notes": "Ancient nature • Cedarwood and olive",
+    "price": "260 SAR",
+    "order": "Order now",
+    "cod": "Cash on delivery",
+    "f1": "100% natural",
+    "f2": "Long lasting",
+    "f3": "Handcrafted"
   },
   "collections": {
     "title": "Collections",
     "empty": "No products in this collection yet.",
     "all": "All collections",
-    "men": {
-      "name": "Men",
-      "text": "Fragrances for men"
-    },
-    "women": {
-      "name": "Women",
-      "text": "Fragrances for women"
-    },
-    "bakhoor": {
-      "name": "Bakhoor",
-      "text": "Warmth that fills the room"
-    }
+    "men": { "name": "Men", "text": "Fragrances for men" },
+    "women": { "name": "Women", "text": "Fragrances for women" },
+    "bakhoor": { "name": "Bakhoor", "text": "Warmth that fills the room" }
+  },
+  "tabs": {
+    "home": "Home",
+    "shop": "Shop",
+    "wishlist": "Wishlist",
+    "bag": "Bag",
+    "menu": "Menu"
   }
 }

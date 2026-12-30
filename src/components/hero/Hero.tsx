@@ -5,56 +5,40 @@ import { OliveBranch } from "@/components/brand/OliveBranch";
 
 export function Hero() {
   const t = useTranslations("hero");
-
   return (
-    <main className="relative overflow-x-hidden bg-[#f5f0e6]">
-      {/* شريط 1970 المتحرك */}
-      <div className="overflow-hidden bg-[#3a4738] py-2 text-[#f5f0e6]">
-        <div className="flex w-max animate-[marquee_18s_linear_infinite] gap-6 whitespace-nowrap text-xs tracking-[0.25em] sm:text-sm">
-          {Array.from({ length: 16 }).map((_, i) => (
-            <span key={i}>• 1970</span>
-          ))}
-        </div>
-      </div>
+    <main className="relative mx-auto max-w-[430px] text-center">
+      <OliveBranch />
 
-      <section className="mx-auto flex min-h-[80dvh] max-w-4xl flex-col justify-center px-4 py-10 sm:px-6">
-        {/* الغصن + الفقرة من 4 سطور */}
-        <div className="grid grid-cols-[1.15fr_1fr] items-center gap-3 sm:gap-8">
-          <div className="flex justify-end">
-            <OliveBranch className="w-40 sm:w-64 md:w-72" />
+      <section className="relative z-20 flex flex-col items-center pt-[62px]">
+        <h1>
+          <Image src="/brand/logo.png" alt="غُصن GHOSN" width={972} height={504} preload className="h-auto w-[173px]" />
+        </h1>
+        <p className="mt-3 font-arabic text-[27px] leading-[36px]">{t("tagline")}</p>
+        <p className="mt-1 text-[12px] leading-[18px]">{t("sub")}</p>
+
+        {/* القوس */}
+        <div className="relative mt-5 h-[310px] w-[230px]">
+          <div className="absolute inset-x-0 top-0 h-[296px] rounded-t-full border border-gold/70" />
+          <div className="absolute left-[7px] top-[7px] flex h-[303px] w-[216px] flex-col justify-end rounded-t-full bg-[#ebe6da] pb-4">
+            <p className="text-[17px] font-bold">{t("product")}</p>
+            <p className="mt-1 whitespace-nowrap text-[9px]">{t("notes")}</p>
           </div>
-          <p
-            dir="rtl"
-            className="font-arabic text-sm leading-[1.9] text-[#2f3a2e] sm:text-lg"
-          >
-            {t("poem")}
-          </p>
         </div>
 
-        {/* اللوجو + العنوان + الزر */}
-        <div className="mx-auto mt-8 flex w-full max-w-md flex-col items-center text-center">
-          <Image
-            src="/brand/logo.png"
-            alt="غُصن GHOSN"
-            width={972}
-            height={504}
-            className="h-auto w-56 sm:w-72"
-          />
+        <p className="mt-2 h-[24px] text-[16px] font-bold">{t("price")}</p>
 
-          <p className="mt-8 font-arabic text-3xl leading-[1.7] text-[#2f3a2e] sm:text-4xl">
-            {t("tagline")}
-          </p>
-          <p className="mt-2 text-sm leading-loose text-[#4a5248] sm:text-base">
-            {t("sub")}
-          </p>
+        <Link href="/collections" className="mt-2 flex h-9 w-[224px] items-center justify-center gap-2 whitespace-nowrap rounded-full bg-forest text-ivory">
+          <span className="text-[14px] font-bold">{t("order")}</span>
+          <span className="h-3 w-px bg-gold" />
+          <span className="text-[11px]">{t("cod")}</span>
+          <span aria-hidden className="text-gold">↗️</span>
+        </Link>
 
-          <Link
-            href="/collections"
-            className="mt-8 inline-block rounded-sm bg-[#3a4738] px-8 py-3 font-arabic text-base text-[#f5f0e6] transition hover:opacity-90"
-          >
-            اشتري الان
-          </Link>
-        </div>
+        <ul className="mt-6 flex h-[30px] w-full items-center justify-center gap-3 whitespace-nowrap bg-[#ebe6da] text-[12px]">
+          <li>{t("f1")}</li><li aria-hidden className="text-gold">•</li>
+          <li>{t("f2")}</li><li aria-hidden className="text-gold">•</li>
+          <li>{t("f3")}</li>
+        </ul>
       </section>
     </main>
   );

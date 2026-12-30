@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { BottomNav } from "@/components/ui/BottomNav";
 import { Footer } from "@/components/ui/Footer";
 import { routing } from "@/i18n/routing";
 import "@fontsource/amiri/400.css";
@@ -26,8 +27,8 @@ export default async function LocaleLayout({ children, params }: Props) {
   setRequestLocale(locale);
   return (
     <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
-      <body className="antialiased">
-        <NextIntlClientProvider>{children}<Footer /></NextIntlClientProvider>
+      <body className="pb-[57px] antialiased md:pb-0">
+        <NextIntlClientProvider>{children}<Footer /><BottomNav /></NextIntlClientProvider>
       </body>
     </html>
   );
